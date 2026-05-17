@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+python-multipart
+httpx
+openai
+duckduckgo-search
+pydantic
+aiofiles

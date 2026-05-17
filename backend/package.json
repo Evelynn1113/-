@@ -1,0 +1,13 @@
+{
+  "name": "live-assistant-backend",
+  "version": "2.1.0",
+  "private": true,
+  "dependencies": {
+    "express": "^5.1.0",
+    "cors": "^2.8.5",
+    "netease-cloud-music-api": "^0.1.8"
+  },
+  "scripts": {
+    "start:netease": "node netease-server.js"
+  }
+}
